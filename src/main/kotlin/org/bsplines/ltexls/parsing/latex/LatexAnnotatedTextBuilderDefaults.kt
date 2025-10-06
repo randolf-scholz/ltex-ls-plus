@@ -643,6 +643,7 @@ object LatexAnnotatedTextBuilderDefaults {
           LatexCommandSignature("\\from[]", LatexCommandSignature.Action.Dummy),
           LatexCommandSignature("\\geometry{}"),
           LatexCommandSignature("\\gls{}", LatexCommandSignature.Action.Dummy),
+          LatexCommandSignature("\\gls*{}", LatexCommandSignature.Action.Dummy),
           LatexCommandSignature("\\glsaddstoragekey{}{}{}"),
           LatexCommandSignature("\\glsentryfull{}", LatexCommandSignature.Action.Dummy),
           LatexCommandSignature("\\glsentrylong{}", LatexCommandSignature.Action.Dummy),
